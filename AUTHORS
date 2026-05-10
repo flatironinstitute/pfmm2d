@@ -1,0 +1,41 @@
+pfmm2d Development Team
+=======================
+
+Lead developer:
+
+  Shidong Jiang  <sjiang@flatironinstitute.org>
+                 Center for Computational Mathematics, Flatiron Institute,
+                 Simons Foundation
+
+Authors of the underlying paper, Pei et al., J. Comput. Phys. 474:111792
+(2023), and contributors to this code:
+
+  Ruqi Pei         <rp696@njit.edu>
+                   Department of Mathematical Sciences, NJIT
+
+  Travis Askham    <askham@njit.edu>
+                   Department of Mathematical Sciences, NJIT
+
+  Leslie Greengard <greengard@courant.nyu.edu>
+                   Center for Computational Mathematics, Flatiron Institute,
+                   Simons Foundation; and
+                   Courant Institute of Mathematical Sciences, NYU
+
+  Shidong Jiang    <sjiang@flatironinstitute.org>
+                   Center for Computational Mathematics, Flatiron Institute,
+                   Simons Foundation
+
+
+Bundled third-party files
+-------------------------
+
+  src/legeexps.f, test/hkrand.f
+      from flatironinstitute/fmm3d (Apache-2.0). Original Legendre
+      expansion routines by V. Rokhlin and collaborators; LAPACK-style
+      RNG hkrand by Z. Gimbutas. Re-licensed under Apache-2.0 in fmm3d.
+
+  src/helmbhrouts.f
+      copyright Travis Askham, 3-Clause BSD.
+
+  test/dlaran.f
+      LAPACK auxiliary RNG, modified 3-Clause BSD.
