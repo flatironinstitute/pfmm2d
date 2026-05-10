@@ -1,0 +1,35 @@
+# build artifacts
+*.o
+*.a
+*.mod
+*.so
+
+# editor/OS
+*~
+.DS_Store
+
+# test executables / outputs
+/test/bench100k
+/test/testalllpfmm2d
+/test/testallypfmm2d
+/test/testallspfmm2d
+/test/testmspfmm2d
+/examples/figure1
+/examples/figure2
+/examples/figure3
+/test/int2
+/test/fort.*
+/test/*.csv
+
+# diagnostic output left by test drivers in the run-from directory
+fort.*
+results.tex
+laplaceresults.tex
+stokesresults.tex
+
+# user-local make.inc overrides
+/make.inc
+
+# build directory
+/build/
+/lib-static/

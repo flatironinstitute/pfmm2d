@@ -1,0 +1,23 @@
+# make.inc.example
+#
+# Copy this file to make.inc and edit as needed. The top-level makefile
+# does `-include make.inc`, so any variable set here overrides the default.
+#
+# Defaults (in the top-level makefile) work on Ubuntu/Debian with apt-installed
+# gfortran, gcc, libfftw3-dev, libfftw3-omp-dev, libfftw3-single, libfftw3-omp.
+# Override below if your FFTW lives elsewhere or your compiler differs.
+
+# ---- compilers ----
+# FC  = gfortran
+# CC  = gcc
+
+# ---- compile flags ----
+# FFLAGS = -fPIC -O3 -funroll-loops -march=native -std=legacy -w
+# CFLAGS = -fPIC -O3
+
+# ---- FFTW library names (e.g. for a non-OpenMP build, use fftw3_threads) ----
+# FFTWNAME      = fftw3
+# FFTWOMPSUFFIX = omp
+
+# ---- override the full FFTW link line if your install is non-standard ----
+# LIBSFFT = -L/opt/fftw/lib -lfftw3 -lfftw3_omp -lfftw3f -lfftw3f_omp -lm -lgomp

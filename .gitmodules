@@ -1,0 +1,6 @@
+[submodule "deps/finufft"]
+	path = deps/finufft
+	url = https://github.com/flatironinstitute/finufft.git
+[submodule "deps/fmm2d"]
+	path = deps/fmm2d
+	url = https://github.com/flatironinstitute/fmm2d.git

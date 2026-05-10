@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use pfmm2d, please cite both this software and the paper below."
+title: "pfmm2d: Periodic FMM in Two Dimensions"
+abstract: >-
+  Fortran library implementing a fast method for imposing periodic
+  boundary conditions on arbitrarily-shaped 2D lattices. Kernels:
+  Laplace (real log and complex 1/z^l), modified Helmholtz (Yukawa),
+  Stokes, and modified Stokes. Uses plane-wave low-rank representations
+  of image-cell sources, coupled with FMM and NUFFT acceleration.
+type: software
+authors:
+  - family-names: Jiang
+    given-names: Shidong
+    email: sjiang@flatironinstitute.org
+    affiliation: "Center for Computational Mathematics, Flatiron Institute"
+  - family-names: Pei
+    given-names: Ruqi
+    affiliation: "Department of Mathematical Sciences, NJIT"
+  - family-names: Askham
+    given-names: Travis
+    affiliation: "Department of Mathematical Sciences, NJIT"
+  - family-names: Greengard
+    given-names: Leslie
+    affiliation: "Center for Computational Mathematics, Flatiron Institute; Courant Institute of Mathematical Sciences, NYU"
+url: "https://github.com/flatironinstitute/pfmm2d"
+license: Apache-2.0
+preferred-citation:
+  type: article
+  title: "A fast method for imposing periodic boundary conditions on arbitrarily-shaped lattices in two dimensions"
+  authors:
+    - family-names: Pei
+      given-names: Ruqi
+    - family-names: Askham
+      given-names: Travis
+    - family-names: Greengard
+      given-names: Leslie
+    - family-names: Jiang
+      given-names: Shidong
+  journal: "Journal of Computational Physics"
+  volume: 474
+  start: 111792
+  year: 2023
+  publisher:
+    name: Elsevier
+  doi: 10.1016/j.jcp.2022.111792
